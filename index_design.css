@@ -1,0 +1,62 @@
+  body {
+      background-color: #f8f9fa;
+  }
+
+  .card {
+      height: 100%;
+  }
+
+  .row>div {
+      margin-bottom: 20px;
+  }
+
+  .data-box {
+      font-size: 1rem;
+      margin-bottom: 10px;
+  }
+
+  .label {
+      font-weight: bold;
+  }
+
+  .led {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      margin-left: 10px;
+      vertical-align: middle;
+      background-color: #dc3545;
+      /* red by default */
+  }
+
+  .led.green {
+      background-color: #28a745;
+  }
+
+  .led.red {
+      background-color: #dc3545;
+  }
+
+  .led.yellow {
+      background-color: #ffc107;
+  }
+
+  .led.blue {
+      background-color: #007bff;
+  }
+
+
+  .gauge-value {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #343a40;
+  }
+
+
+  /* === Chart Placeholder === */
+/* #chart1 {
+    border: 2px dashed #cbd5e1;
+    height: 200px;
+    background-color: #ffffff;
+} */
